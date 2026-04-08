@@ -1,0 +1,177 @@
+
+:root{
+    --background-image: linear-gradient(315deg, rgba(4, 128, 251, 1) 1%, rgba(161, 79, 121, 1) 100%);   
+    --footer-background-image: linear-gradient(180deg, rgba(4, 128, 251, 1) 1%, rgba(161, 79, 121, 1) 100%); 
+    --color-icons: aquamarine;
+    --hover-check:  #33ff14;
+    --hover-trash: red;
+}
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    background: var(--background-image);
+}
+
+/*estilos card*/
+
+.card{
+    width: 550px;
+    height: 500px;
+    padding: 25px;
+    border-radius: 20px;
+
+    /*Efecto Glas*/
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255, 0.2);
+    box-shadow: 0 8px 32px rgba(0,0,0, 0.2);
+
+}
+
+.inputText{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.input{
+
+    flex: 1;
+    padding: 10px;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+    border:none;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 16px;
+}
+
+.input::placeholder{
+    color: rgba(255,255,255,0.7);
+}
+
+.btnAñadir{
+    padding: 10px 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    
+
+    background: linear-gradient(135deg, #8b5cf6, #6366f1);
+    color: white;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btnAñadir:hover{
+
+    box-shadow: 0 8px 20px rgba(154, 155, 238, 0.6);  
+
+}  
+
+.newTask{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+   transition: all 0.3s ease-in;
+}
+
+.task{
+    margin: 0.5rem;
+    padding: 0.25em 1.5em;
+    font-size: 18px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;    
+    background: var(--background-image);
+    border-radius: 30px;
+    color: aquamarine;
+    
+
+}
+.task-item {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+
+
+.completada .task-item{
+    text-decoration: line-through;
+    opacity: 0.8;
+}
+
+.actions .fa-check{
+    margin: 10px;
+    font-size: 12px;
+    color:var(--color-icons);
+    transition: all 0.1s ease;
+
+}
+
+.fa-check:hover{
+    color:var(--hover-check);
+     
+}
+
+.actions .fa-trash{
+    font-size: 12px;
+    color:var(--color-icons);
+    transition: all 0.2s ease;
+}
+.fa-trash:hover{
+   
+    color:var(--hover-trash);
+}
+
+
+
+.task.removing{
+    animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes fadeOut{
+    0%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+}
+
+    
+
+
+
+
+
+
+
