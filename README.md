@@ -2,17 +2,11 @@
 
 Aplicación web de lista de tareas desarrollada con **JavaScript Vanilla**, que permite agregar, completar y eliminar tareas con persistencia en el navegador mediante **localStorage**.
 
----
 
-## 🚀 Demo
-
-👉 Próximamente disponible con GitHub Pages
-
----
 
 ## 📸 Preview
 
-![alt text](image-1.png)
+![alt text](image.png)
 
 ---
 
